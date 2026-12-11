@@ -23,6 +23,7 @@ const modelLinks = [
 const simulationLinks = [
   { href: "/simulation/erlang-b", label: "Erlang-B" },
   { href: "/simulation/emlm", label: "EMLM" },
+  { href: "/simulation/lag", label: "LAG" },
 ];
 
 const theoryLinks = [
@@ -37,6 +38,7 @@ const theoryLinks = [
   { href: "/theory/traffic-load", label: "Traffic Load" },
   { href: "/theory/poisson-traffic", label: "Poisson Traffic" },
   { href: "/theory/markov-chains", label: "Markov Chains & Birth-Death" },
+  { href: "/theory/local-balance", label: "Local Balance & Reversibility" },
   { href: "/theory/insensitivity", label: "Insensitivity Property" },
   {
     href: "/theory/classification-of-loss-models",

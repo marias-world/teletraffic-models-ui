@@ -42,6 +42,14 @@ export default function Home() {
               DES Simulation: EMLM
             </Link>
           </li>
+          <li>
+            <Link
+              href="/simulation/lag"
+              className="block sm:inline-block px-4 py-2 font-bold border border-blue-500 text-blue-500 rounded-md hover:bg-blue-50 hover:text-blue-700 transition-colors duration-200"
+            >
+              DES Simulation: LAG
+            </Link>
+          </li>
         </ul>
 
         <h2 className="text-2xl">Analytical Models:</h2>
@@ -136,6 +144,14 @@ export default function Home() {
               className="block sm:inline-block px-4 py-2 font-bold border border-blue-500 text-blue-500 rounded-md hover:bg-blue-50 hover:text-blue-700 transition-colors duration-200"
             >
               Markov Chains &amp; Birth-Death Process
+            </Link>
+          </li>
+          <li>
+            <Link
+              href="/theory/local-balance"
+              className="block sm:inline-block px-4 py-2 font-bold border border-blue-500 text-blue-500 rounded-md hover:bg-blue-50 hover:text-blue-700 transition-colors duration-200"
+            >
+              Local Balance &amp; Reversibility
             </Link>
           </li>
           <li>
