@@ -63,7 +63,7 @@ export default function Overview() {
       </div>
 
       <p className="text-slate-600 leading-relaxed text-sm">
-        The analytical benchmark is the{" "}
+        The analytical formula is the{" "}
         <Link
           href="/kaufman-roberts"
           className="text-sky-600 hover:underline font-medium"
